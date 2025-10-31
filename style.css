@@ -1,0 +1,99 @@
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(230, 230, 230);
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fundo {
+    background-color: rgb(241, 240, 240);
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.2);
+    width: 655px;
+    height: 347px;
+    border-radius: 21px;
+    position: relative;
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    gap: 50px;
+    padding-left: 100px;
+
+}
+
+.fundo img {
+    position: absolute;
+    align-self: center;
+    left: -13%;
+    width: 300px;
+    
+}
+
+.tipografia {
+    display: flex;
+    justify-content: center;
+    padding-left:20%;    
+
+    flex-direction: column;
+}
+
+.tipografia h1:first-child {
+    font-weight: 700;
+}
+
+.linha {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+    margin-top: 30px;
+    padding-bottom: 10px;
+    width: 90%;
+}
+
+.linha h2 {
+    font-size: 17px;
+    font-weight: 500;
+    margin: 0;
+    flex: 1;
+}
+
+.botao {
+    
+    background-image: url("src/Design\ sem\ nome\ \(5\)\ 1.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    padding: 6px 30px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+.botao:hover {
+    background-image: url("src/seta\ aberta.png");
+}
+
+.resposta {
+    max-height: 0px;
+    overflow:hidden;
+    opacity: 0;
+    transition: all 0.4s ease;
+    font-size: 15px;
+    color: #444;
+    margin-top: 5px;
+}
+
+.resposta.ativa {
+  max-height: 200px; /* altura máxima do texto */
+  opacity: 1;
+}
+
+
